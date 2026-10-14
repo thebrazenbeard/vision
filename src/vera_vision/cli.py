@@ -11,6 +11,8 @@ from .pipeline import VisionPipeline
 from .local_vision import LocalOllamaObserver, LocalSemanticSampler
 
 
+import utils.transport
+import utils.session
 def parser() -> argparse.ArgumentParser:
     app = argparse.ArgumentParser(
         prog="vera-vision", description="Read video FROM a source and produce observations FOR Vera"
